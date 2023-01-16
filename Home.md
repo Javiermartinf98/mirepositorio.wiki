@@ -3,7 +3,7 @@
  * [GITHUB - DESPLIEGUE DE RUNNERS EN KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Despliegue-de-Github-runners--en-Kubernetes
 )
  * [GITHUB - MIGRAR REPOSITORIO A ORGANIZACIÓN](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Migrar-repositorio-a-otra-organizaci%C3%B3n)
- * [INTEGRACIÓN CONTINUA DE GITHUB | JENKINS| SONARQUBE| NEXUS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Integraci%C3%B3n-cont%C3%ADnua-GitHub-%7C-Jenkins-%7C-SonarQube-%7C-Nexus#integraci%C3%B3n-cont%C3%ADnua-github--jenkins--sonarqube--nexus)
+ * [INTEGRACIÓN CONTINUA DE GITHUB | JENKINS| SONARQUBE| NEXUS](https://github.com/Javiermartinf98/mirepositorio/wiki/Integraci%C3%B3n-cont%C3%ADnua-GitHub-%7C-Jenkins-%7C-SonarQube-%7C-Nexus)
  * [GITHUB - SSH INTEGRATION: DEPLOY KEY](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Deploy-keys)
  * [INFRAESTRUCTURA KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Infraestructura-kubernetes.)
  * [TEAMPASS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/TeamPass)
