@@ -1,6 +1,5 @@
 ## DOCUMENTACIÓN
 ### GITHUB
- * [GITHUB - ISSUES](https://github.hpe.com/GitHub/IssueTracking/issues)
  * [GITHUB - ACTIONS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Github-Actions) 
  * [GITHUB - DESPLIEGUE DE RUNNERS EN KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Despliegue-de-Github-runners--en-Kubernetes
 )
