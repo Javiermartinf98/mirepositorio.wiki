@@ -1,5 +1,5 @@
 ## DOCUMENTACIÓN
- * [GITHUB - ACTIONS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Github-Actions) 
+ * [GITHUB - ACTIONS](https://github.com/Javiermartinf98/mirepositorio/wiki/Github-Actions) 
  * [GITHUB - DESPLIEGUE DE RUNNERS EN KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Despliegue-de-Github-runners--en-Kubernetes
 )
  * [GITHUB - MIGRAR REPOSITORIO A ORGANIZACIÓN](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Migrar-repositorio-a-otra-organizaci%C3%B3n)
