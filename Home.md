@@ -9,7 +9,7 @@
 
  * [GITHUB - SSH INTEGRATION: DEPLOY KEY](https://github.com/Javiermartinf98/mirepositorio/wiki/Deploy-keys)
 
- * [INFRAESTRUCTURA KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Infraestructura-kubernetes.)
+ * [INFRAESTRUCTURA KUBERNETES](https://github.com/Javiermartinf98/mirepositorio/wiki/Infraestructura-kubernetes.)
 
  * [TEAMPASS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/TeamPass)
 
