@@ -7,7 +7,7 @@
 
  * [INTEGRACIÓN CONTINUA DE GITHUB | JENKINS| SONARQUBE| NEXUS](https://github.com/Javiermartinf98/mirepositorio/wiki/Integraci%C3%B3n-cont%C3%ADnua-GitHub-%7C-Jenkins-%7C-SonarQube-%7C-Nexus)
 
- * [GITHUB - SSH INTEGRATION: DEPLOY KEY](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Deploy-keys)
+ * [GITHUB - SSH INTEGRATION: DEPLOY KEY](https://github.com/Javiermartinf98/mirepositorio/wiki/Deploy-keys)
 
  * [INFRAESTRUCTURA KUBERNETES](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Infraestructura-kubernetes.)
 
