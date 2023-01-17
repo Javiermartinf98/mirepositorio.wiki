@@ -11,7 +11,7 @@
 
  * [INFRAESTRUCTURA KUBERNETES](https://github.com/Javiermartinf98/mirepositorio/wiki/Infraestructura-kubernetes.)
 
- * [TEAMPASS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/TeamPass)
+ * [TEAMPASS](https://github.com/Javiermartinf98/mirepositorio/wiki/TeamPass)
 
  * [SONARQUBE - LENGUAJES SOPORTADOS](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/SonarQCompatibilidades)
 
