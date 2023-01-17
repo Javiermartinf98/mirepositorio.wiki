@@ -15,7 +15,7 @@
 
  * [SONARQUBE - LENGUAJES SOPORTADOS](https://github.com/Javiermartinf98/mirepositorio/wiki/SonarQube-Compatibilidades)
 
- * [SONARQUBE - ENVIAR MAILS-SONARQUBE](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/Configurar-notificaciones-mail-Sonarqube)
+ * [SONARQUBE - ENVIAR MAILS-SONARQUBE](https://github.com/Javiermartinf98/mirepositorio/wiki/Configurar-notificaciones-mail-Sonarqube)
 
  * [TRIVY- ANÁLISIS DE VULNERABILIDADES DE IMÁGENES DOCKER](https://github.hpe.com/hpe/CTGDevopsProgram/wiki/TRIVY-PARA-EL-AN%C3%81LISIS-DE-VULNERABILIDADES-DE-IM%C3%81GENES-DOCKER)
  
